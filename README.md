@@ -8,6 +8,8 @@ Wrap **any** widget so it smoothly expands and collapses when its header is
 tapped. No controllers to wire up, no boilerplate — but full control when you
 want it.
 
+![easy_expandable demo](https://raw.githubusercontent.com/HotShots-Labs/easy_expandable/main/doc/demo.gif)
+
 - 🎯 **Wrap anything** — the header and the body are your widgets.
 - 🪗 **Smooth reveal** — the body slides out from under a clip (no fade flicker).
 - 🎛️ **Controlled or uncontrolled** — let the widget own its state, or drive it

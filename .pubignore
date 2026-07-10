@@ -1,0 +1,46 @@
+# A .pubignore in a directory fully REPLACES the .gitignore in that same
+# directory for publishing, so this file must repeat every root .gitignore rule
+# and then add publish-only extras. Keep it in sync with .gitignore.
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Editor configuration
+.vscode/
+
+# Flutter/Dart/Pub related
+/pubspec.lock
+**/doc/api/
+.dart_tool/
+.flutter-plugins-dependencies
+/build/
+/coverage/
+
+# Generated native scaffolding for the example app.
+example/android/
+example/ios/
+example/linux/
+example/macos/
+example/windows/
+example/web/
+example/pubspec.lock
+example/.metadata
+
+# Publish-only: demo media is referenced from the README via an absolute raw
+# URL, so it does not need to ship inside the package archive.
+doc/
