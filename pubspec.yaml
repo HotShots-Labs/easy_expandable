@@ -1,0 +1,30 @@
+name: easy_expandable
+description: >-
+  Wrap any widget so it smoothly expands and collapses when its header is
+  tapped. Zero-boilerplate, controlled or uncontrolled, with lazy body building.
+version: 0.1.0
+homepage: https://github.com/HotShots-Labs/easy_expandable
+repository: https://github.com/HotShots-Labs/easy_expandable
+issue_tracker: https://github.com/HotShots-Labs/easy_expandable/issues
+
+topics:
+  - expandable
+  - expansion
+  - accordion
+  - collapse
+  - animation
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:

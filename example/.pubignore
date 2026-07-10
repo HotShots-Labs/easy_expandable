@@ -1,0 +1,18 @@
+# The example ships as Dart source only. Exclude generated native scaffolding
+# (which can contain a local Apple DEVELOPMENT_TEAM, signing config and absolute
+# paths) and all build/tooling artifacts from the published package.
+android/
+ios/
+linux/
+macos/
+windows/
+web/
+
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+.metadata
+.idea/
+*.iml
