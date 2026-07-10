@@ -1,5 +1,9 @@
 # easy_expandable
 
+[![pub package](https://img.shields.io/pub/v/easy_expandable.svg)](https://pub.dev/packages/easy_expandable)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+
 Wrap **any** widget so it smoothly expands and collapses when its header is
 tapped. No controllers to wire up, no boilerplate — but full control when you
 want it.
